@@ -1,6 +1,7 @@
 {
-  "serverHost": "example.aternos.me",
-  "serverPort": 12345,
-  "botUsername": "MyBot",
+  "serverHost": orriyadcz-SMP.aternos.me
+  "serverPort": 37145
+  "botUsername": or cz
+  
   "botChunk": 1
 }
