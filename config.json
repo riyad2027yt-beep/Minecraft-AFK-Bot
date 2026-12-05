@@ -1,7 +1,7 @@
 {
-  "serverHost": orriyadcz-SMP.aternos.me
+  "serverHost": "orriyadcz-SMP.aternos.me"
   "serverPort": 37145
-  "botUsername": or cz
+  "botUsername": "or cz"
   
   "botChunk": 1
 }
